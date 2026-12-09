@@ -1,6 +1,6 @@
-# Muhammad Ala Mdah Mkhlf
+# m7mdrex1
 
-I'm a cybersecurity and networks engineering student in Iraq. I build open-source apps for Windows and Android, and I enjoy working with electronics and 3D printing.
+I'm a cybersecurity and networks engineering student. I build open-source apps for Windows and Android, and I enjoy working with electronics and 3D printing.
 
 ## Open-source apps
 
@@ -25,3 +25,5 @@ A prayer companion with on-device prayer times, a Qibla compass, Adhan reminders
 [Download the APK](https://github.com/m7mdrex1/afaq/releases/latest) · [Source and build instructions](https://github.com/m7mdrex1/afaq#build-from-source) · [Privacy policy](https://m7mdrex1.github.io/afaq/privacy.html)
 
 *Built with Kotlin and Jetpack Compose · MIT license*
+
+[Discord](https://discord.com/users/728169818389217303)
