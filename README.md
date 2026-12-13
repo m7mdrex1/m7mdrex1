@@ -12,7 +12,7 @@ I'm a cybersecurity and networks engineering student. I build open-source apps f
 
 [Download for Windows](https://github.com/m7mdrex1/circlo/releases/latest) · [Source and build instructions](https://github.com/m7mdrex1/circlo#build-from-source)
 
-<img src="https://raw.githubusercontent.com/m7mdrex1/circlo/main/docs/screenshots/circle-to-search.png" alt="Circlo Circle to Search overlay with a selected object and the Search image button" width="720">
+<img src="assets/circlo-features.png" width="620" alt="Circlo features: Circle to Search, English and Arabic text recognition, translation and screenshots, QR and barcode scanning, and file tools for conversion, resizing, compression and ZIP archives.">
 
 *Built with C# and WPF · MIT license*
 
