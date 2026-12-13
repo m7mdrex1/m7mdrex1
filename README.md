@@ -8,11 +8,11 @@ I'm a cybersecurity and networks engineering student. I build open-source apps f
 
 <img align="right" src="https://raw.githubusercontent.com/m7mdrex1/circlo/main/app/Circlo/Assets/circlo-256.png" alt="" width="56">
 
-Circle part of your screen to search it or copy text with on-device OCR. Drag a file onto the wheel to convert, resize, or compress it from File Explorer.
+**Circle to Search for Windows.** Press **Home**, draw around anything on your screen, then choose **Search image**. You can also select and copy on-screen text with on-device OCR.
 
 [Download for Windows](https://github.com/m7mdrex1/circlo/releases/latest) · [Source and build instructions](https://github.com/m7mdrex1/circlo#build-from-source)
 
-<img src="https://raw.githubusercontent.com/m7mdrex1/circlo/main/docs/screenshots/wheel-convert.png" alt="Circlo's file wheel showing eight conversion options" width="460">
+<img src="https://raw.githubusercontent.com/m7mdrex1/circlo/main/docs/screenshots/circle-to-search.png" alt="Circlo Circle to Search overlay with a selected object and the Search image button" width="720">
 
 *Built with C# and WPF · MIT license*
 
