@@ -26,4 +26,20 @@ A prayer companion with on-device prayer times, a Qibla compass, Adhan reminders
 
 *Built with Kotlin and Jetpack Compose · MIT license*
 
+### VoxType · Windows
+
+Dictate into a text field or edit selected text by voice using global shortcuts. VoxType uses your own Gemini API key and saves a searchable transcript history on your device.
+
+[Download for Windows](https://github.com/m7mdrex1/voxtype/releases/latest) · [Source and build instructions](https://github.com/m7mdrex1/voxtype#build-from-source)
+
+*Built with Rust, Tauri, and TypeScript · MIT license*
+
+### Aroga · Android and Windows
+
+A local-first organizer for notes, daily tasks, and college planning. Organize notes in nested pages, carry unfinished tasks forward, and track classes, assignments, and exams. Your workspace works offline.
+
+[Download for Windows or Android](https://github.com/m7mdrex1/aroga-releases/releases/latest) · [Source and build instructions](https://github.com/m7mdrex1/aroga/blob/main/CONTRIBUTING.md)
+
+*MIT license*
+
 [Discord](https://discord.com/users/728169818389217303)
