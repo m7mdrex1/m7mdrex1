@@ -26,6 +26,14 @@ A prayer companion with on-device prayer times, a Qibla compass, Adhan reminders
 
 *Built with Kotlin and Jetpack Compose · MIT license*
 
+### Taqs · طقس · Android
+
+An Arabic-first weather app with an English layout, a seven-day forecast, and two home-screen widgets. Drag across the hourly chart to explore wind speed, direction, and gusts. The last forecast stays available offline.
+
+[Download the APK](https://github.com/m7mdrex1/taqs/releases/latest) · [Screenshots and source](https://github.com/m7mdrex1/taqs) · [Data and privacy](https://github.com/m7mdrex1/taqs#data-and-privacy)
+
+*Built with Kotlin, Jetpack Compose, and Glance · MIT license*
+
 ### VoxType · Windows
 
 Dictate into a text field or edit selected text by voice using global shortcuts. VoxType uses your own Gemini API key and saves a searchable transcript history on your device.
