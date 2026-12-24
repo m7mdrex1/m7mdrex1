@@ -4,19 +4,15 @@ I'm a cybersecurity and networks engineering student. I build open-source apps f
 
 ## Open-source apps
 
-### Circlo · Windows
+### Circlo V2 · Windows
 
-<img align="right" src="https://raw.githubusercontent.com/m7mdrex1/circlo/main/app/Circlo/Assets/circlo-256.png" alt="" width="56">
+<img align="right" src="https://raw.githubusercontent.com/m7mdrex1/circlo-v2/main/assets/circlo-256.png" alt="" width="56">
 
-**Circle to Search for Windows.** Press **Home**, draw around anything on your screen, then choose **Search image**. You can also select and copy on-screen text with on-device OCR.
+**Circle to Search for Windows.** Press **Home**, circle an area, then search for the image or select text to copy. Circlo V2 also includes a file action menu for conversion and image editing.
 
-[Download Windows installer](https://github.com/m7mdrex1/circlo/releases/latest/download/Circlo-Setup.exe) · [Portable ZIP](https://github.com/m7mdrex1/circlo/releases/latest/download/Circlo-Portable.zip) · [Source and build instructions](https://github.com/m7mdrex1/circlo#build-from-source)
+[View source on GitHub](https://github.com/m7mdrex1/circlo-v2) · [Download Windows installer](https://github.com/dukany-app/circlo/releases/latest/download/Circlo-Setup.exe)
 
-**Uninstall Circlo** from the Windows Start menu after installing with Circlo Setup.
-
-<img src="assets/circlo-features.png" width="620" alt="Circlo features: Circle to Search, English and Arabic text recognition, translation and screenshots, QR and barcode scanning, and file tools for conversion, resizing, compression and ZIP archives.">
-
-*Built with C# and WPF · MIT license*
+*Fork of [dukany-app/circlo](https://github.com/dukany-app/circlo) · MIT license*
 
 ### Afaq · Android
 
