@@ -12,6 +12,8 @@ I'm a cybersecurity and networks engineering student. I build open-source apps f
 
 [Download Windows installer](https://github.com/m7mdrex1/circlo/releases/latest/download/Circlo-Setup.exe) · [Portable ZIP](https://github.com/m7mdrex1/circlo/releases/latest/download/Circlo-Portable.zip) · [Source and build instructions](https://github.com/m7mdrex1/circlo#build-from-source)
 
+**Uninstall Circlo** from the Windows Start menu after installing with Circlo Setup.
+
 <img src="assets/circlo-features.png" width="620" alt="Circlo features: Circle to Search, English and Arabic text recognition, translation and screenshots, QR and barcode scanning, and file tools for conversion, resizing, compression and ZIP archives.">
 
 *Built with C# and WPF · MIT license*
